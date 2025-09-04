@@ -193,7 +193,7 @@ export const LockInterface: React.FC<LockInterfaceProps> = ({ onLock, isLoading 
             </label>
             <div className="border border-gray-200 rounded-lg p-4 bg-gray-50">
               <WalletTokenSelector
-                onSelect={(mint, decimals) => setFormData({ ...formData, tokenMint: mint, tokenDecimals: Number(decimals) })}
+                onSelect={(mint, _symbol, _balance, decimals) => setFormData({ ...formData, tokenMint: mint, tokenDecimals: Number(decimals) })}
                 selectedMint={formData.tokenMint}
               />
             </div>
